@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cards</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      padding: 20px;
+    }
+
+    .container {
+      display: flex;
+      gap: 0;
+    }
+
+    .card {
+      width: 33%;
+      padding: 20px;
+      text-align: center;
+      box-sizing: border-box;
+    }
+
+    .card:nth-child(1) { background-color: #add8e6; }
+    .card:nth-child(2) { background-color: #c0c0c0; }
+    .card:nth-child(3) { background-color: #f08080; }
+
+    .card h2 {
+      font-size: 18px;
+      margin-bottom: 15px;
+    }
+
+    .card img {
+      width: 100%;
+      max-width: 250px;
+      height: 220px;
+      object-fit: cover;
+      display: block;
+      margin: 0 auto 15px auto;
+    }
+
+    .card p {
+      font-size: 14px;
+      margin-bottom: 15px;
+    }
+
+    .card a {
+      display: inline-block;
+      background-color: #00008b;
+      color: white;
+      padding: 8px 18px;
+      text-decoration: none;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+
+  <h2>Conceito de cards</h2>
+
+  <div class="container">
+
+    <div class="card">
+      <h2>Primeiro Item</h2>
+      <img src="https://i0.statig.com.br/bancodeimagens/2f/ym/i8/2fymi85z5vo5pcl5rsnsr3xgi.jpg" alt="Cachorro caramelo">
+      <p>Sou viralatas caramelo, perseguidor de motoqueiros e ciclistas...</p>
+      <a href="#">Saiba mais</a>
+    </div>
+
+    <div class="card">
+      <h2>Segundo Item</h2>
+      <img src="images-2.jpeg" alt="Coragem o Cão Covarde">
+      <p>Coragem era um desenho animado exibido pelo SBT que fez muito sucesso</p>
+      <a href="#">Saiba mais</a>
+    </div>
+
+    <div class="card">
+      <h2>Terceiro Item</h2>
+      <img src="images-3.jpeg" alt="Intrigado">
+      <p>Geralmente quando algo nos deixa sem reação ou pensativos dizemos que estamos intrigados.</p>
+      <a href="#">Saiba mais</a>
+    </div>
+
+  </div>
+
+</body>
+</html>
